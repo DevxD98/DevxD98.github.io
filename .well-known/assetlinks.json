@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.y2kplayer",
+      "sha256_cert_fingerprints": ["33:6E:02:51:03:ED:C2:72:AE:FD:35:48:FF:90:A7:BE:46:B2:1A:C7:48:FB:9B:04:07:21:49:F5:A7:4D:41:65"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.y2kplayer.releaseqa",
+      "sha256_cert_fingerprints": ["33:6E:02:51:03:ED:C2:72:AE:FD:35:48:FF:90:A7:BE:46:B2:1A:C7:48:FB:9B:04:07:21:49:F5:A7:4D:41:65"]
+    }
+  }
+]
