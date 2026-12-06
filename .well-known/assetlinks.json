@@ -34,5 +34,19 @@
         "33:6E:02:51:03:ED:C2:72:AE:FD:35:48:FF:90:A7:BE:46:B2:1A:C7:48:FB:9B:04:07:21:49:F5:A7:4D:41:65"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.stereo.exe",
+      "sha256_cert_fingerprints": [
+        "7C:D0:8E:AF:C7:07:AE:49:A8:54:45:82:0D:94:D5:C6:78:14:4B:31:24:5C:00:77:F7:23:27:59:9B:E1:85:61",
+        "33:6E:02:51:03:ED:C2:72:AE:FD:35:48:FF:90:A7:BE:46:B2:1A:C7:48:FB:9B:04:07:21:49:F5:A7:4D:41:65",
+        "4A:CB:77:8D:03:1D:41:4C:2F:22:9D:0F:8D:AA:1C:37:2A:43:78:A8:B9:B7:77:57:16:14:3D:49:F9:CA:FA:46"
+      ]
+    }
   }
 ]
